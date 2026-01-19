@@ -1,2 +1,2 @@
 # myweb
-我的个人网站设计，用于资料分享
+Towards the Boundless Realm
